@@ -39,7 +39,7 @@ export default function RootLayout({
               </h1>
               <ul className="mx-auto">
                 <li className="text-lg">
-                  Mid-Level Full Stack Software Engineer
+                  Full Stack Software Engineer
                 </li>
               </ul>
             </article>
