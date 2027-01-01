@@ -12,9 +12,6 @@ export default function Contacts() {
       <Anchor href="https://www.linkedin.com/in/zolppy" target="_blank">
         Linkedin
       </Anchor>
-      <Anchor href="http://wa.me/5574981343313" target="_blank">
-        WhatsApp
-      </Anchor>
     </>
   );
 }
