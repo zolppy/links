@@ -28,7 +28,7 @@ export default function RootLayout({
           <section className="flex flex-col gap-y-6">
             <article className="flex flex-col gap-y-4">
               <Image
-                src={avatar}
+                src="https://avatars.githubusercontent.com/u/94535032?v=4"
                 alt=""
                 height={112}
                 width={112}
