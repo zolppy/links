@@ -19,7 +19,7 @@ export default function Home() {
       <Anchor href="https://portfolio-zol.vercel.app" target="_blank">
         Portfolio
       </Anchor>
-      <Anchor href="https://drive.google.com/file/d/1uzuoeUFC20mh0b-4EQxxgykSvUtivep8/view?usp=drive_link" target="_blank">
+      <Anchor href="https://drive.google.com/drive/folders/15q560kgr-VdPRFGRdkMLk8rKlXEi9D9P?usp=sharing" target="_blank">
         Resume
       </Anchor>
     </>
